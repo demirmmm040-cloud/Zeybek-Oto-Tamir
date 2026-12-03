@@ -1,0 +1,6 @@
+{
+  "name": "Zeybek Otomotiv",
+  "description": "Bursa Osmangazi'de güvenilir araç bakım, mekanik onarım, arıza tespit, periyodik bakım ve oto yıkama hizmetleri sunan Zeybek Oto Tamir ve Bakım Servisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
